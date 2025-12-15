@@ -1,0 +1,22 @@
+WASTE CLASSIFIER SETUP - LAPTOP
+
+1. Install Python 3.10 (if not installed)
+   https://www.python.org/downloads/
+
+2. Open terminal in this folder
+
+3. Install dependencies:
+   pip install -r requirements.txt
+
+4. Run the app:
+   python app.py
+
+5. If webcam doesn't work:
+   - Check camera permissions
+   - Try changing camera index in app.py (line with cv2.VideoCapture(0))
+
+MODEL FILES:
+- ph_waste_model.h5 (91%+ accuracy model)
+- class_mapping.json (category labels)
+
+DEMO READY! 🎉
